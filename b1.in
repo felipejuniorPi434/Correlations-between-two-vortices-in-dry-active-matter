@@ -1,0 +1,16 @@
+filmclick	0
+Nessay		30
+d0	3.0
+n_celula	4
+noiseTheta	0.001
+nparallel	0
+CY_AF	101000
+CY_BE	100000
+NOBS	2
+Thecycle	1000000
+diam	1.0				
+stepT	0.001	
+kappa	50.0
+NstepT	2000000
+kappaObs	1000.00
+v0		1.0
