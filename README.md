@@ -16,6 +16,7 @@ The simulations are based on the two-dimensional Angular Brownian Model (ABM) de
 * `b1.in` — Input file containing the simulation parameters.
 * `filegap.txt` — File containing the gap parameter used in the simulation.
 * 'file_diamobs1.txt'-- File containing the size of the obstacles
+* 'fileDen.txt'_ File containing the density of particles in free space
 
 ## Compilation
 
