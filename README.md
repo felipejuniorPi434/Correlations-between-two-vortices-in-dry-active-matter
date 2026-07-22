@@ -10,7 +10,7 @@ This repository contains the source code and input files used to perform the num
 
 The simulations are based on the two-dimensional Angular Brownian Model (ABM) described in the paper. The system consists of active particles interacting with two identical circular obstacles under periodic boundary conditions.
 
-## Repository contents
+## Repository contents(please do not change the another input files to avoid problems)
 
 * `2N_OBS2_otiEuler.c` — C source code implementing the numerical simulations.
 * `b1.in` — Input file containing the simulation parameters.
